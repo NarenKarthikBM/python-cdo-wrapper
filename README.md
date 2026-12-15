@@ -3,7 +3,7 @@
 [![PyPI version](https://badge.fury.io/py/python-cdo-wrapper.svg)](https://badge.fury.io/py/python-cdo-wrapper)
 [![Python versions](https://img.shields.io/pypi/pyversions/python-cdo-wrapper.svg)](https://pypi.org/project/python-cdo-wrapper/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Tests](https://github.com/NarenKarthikBM/python-cdo-wrapper/workflows/Tests/badge.svg)](https://github.com/NarenKarthikBM/python-cdo-wrapper/actions)
+[![Tests](https://github.com/NarenKarthikBM/python-cdo-wrapper/actions/workflows/tests.yml/badge.svg)](https://github.com/NarenKarthikBM/python-cdo-wrapper/actions/workflows/tests.yml)
 
 A **Django ORM-inspired**, type-safe Python wrapper for [CDO (Climate Data Operators)](https://code.mpimet.mpg.de/projects/cdo/) with seamless xarray integration. Build complex CDO pipelines with **lazy evaluation**, **chainable queries**, and **one-liner anomaly calculations**.
 
@@ -1238,8 +1238,9 @@ If you use this package in your research, please consider citing:
 ```bibtex
 @software{python_cdo_wrapper,
   title = {Python CDO Wrapper},
-  author = {B M Naren Karthik},
-  year = {2024},
+  author = {B M, Naren Karthik},
+  year = {2025},
+  version = {1.1.2},
   url = {https://github.com/NarenKarthikBM/python-cdo-wrapper},
 }
 ```

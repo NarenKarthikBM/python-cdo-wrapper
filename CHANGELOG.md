@@ -398,7 +398,7 @@ Query methods for data selection:
 - Automatic fallback to text output if parsing fails
 - Full backward compatibility - existing code continues to work unchanged
 
-## [0.1.0] - 2024-12-05
+## [0.1.0] - 2025-12-05
 
 ### Added
 - Initial release of python-cdo-wrapper
