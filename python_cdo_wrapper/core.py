@@ -476,6 +476,8 @@ def cdo(
 
     elif return_xr:
         # Data commands with xarray: load and return dataset
+        # output_file is always set for data commands (user path or temp file)
+        assert output_file is not None
         try:
             ds = xr.open_dataset(output_file)
         finally:
