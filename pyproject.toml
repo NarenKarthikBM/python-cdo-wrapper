@@ -163,6 +163,8 @@ known-first-party = ["python_cdo_wrapper"]
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
+# Keep hand-formatted code examples in the docs as they are
+exclude = ["*.md"]
 
 # MyPy configuration
 [tool.mypy]
